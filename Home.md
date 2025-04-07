@@ -1,1 +1,2 @@
-Welcome to the laradashboard wiki!
+For documentation visit -
+https://laradashboard.com/docs/
